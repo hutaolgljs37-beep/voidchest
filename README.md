@@ -6,15 +6,15 @@
 | --- | --- |
 | 模组 ID | `voidchest` |
 | 环境 | Fabric，主要功能在客户端 |
-| 前置 | Fabric Loader ≥ 0.16.13、Fabric API、malilib ≥ 0.25.0、Litematica、Java 21 |
+| 前置 | Fabric Loader ≥ 0.16.13、Fabric API、[malilib](https://github.com/sakura-ryoko/malilib) ≥ 0.25.0、[Litematica](https://github.com/sakura-ryoko/litematica)、Java 21 |
 | 适用版本 | Minecraft 1.21.6 |
 | 许可证 | MIT |
 
-## 各部分从哪来
+## 前置与致谢
 
-- **投影、粘贴**：用的是 Litematica（别人的模组）。粘贴走的就是投影自带的粘贴那条线。
-- **打印**：核心来自 litematica-printer（也是别人的模组），我们是在它基础上做了优化，优化了哪些后面补上。
-- **仓库、分类页签、界面**：本项目自己写的。
+- **Litematica（投影）**：粘贴用的就是投影自带的功能。本模组跟的是 [sakura-ryoko 维护的分支](https://github.com/sakura-ryoko/litematica)，原作者 [maruohon](https://github.com/maruohon/litematica)，LGPL-3.0。
+- **litematica-printer**：打印的核心来自它，我们在此基础上做了优化，细节后面补。
+- 中央仓库、分类页签、界面是本项目自己写的。
 
 ## 有哪几种模式
 
